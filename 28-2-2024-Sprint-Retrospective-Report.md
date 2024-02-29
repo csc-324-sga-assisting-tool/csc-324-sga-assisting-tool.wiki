@@ -14,7 +14,7 @@
 
 ***How were your team's group dynamics last sprint?***
 
-> Work went well and communication was good. No one had any miscommunications to discuss
+Work went well and communication was good. No one had any miscommunications to discuss
 
 ## Positives
 
