@@ -1,5 +1,10 @@
 [Home](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki)
+
+
+[Style Guide](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Style-Guide)
+
 # Sprint Reports
+
 ## Sprint 2
 [Planning - Feb 28, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-28-2-Sprint-Planning-Report)
 ## Sprint 1 
