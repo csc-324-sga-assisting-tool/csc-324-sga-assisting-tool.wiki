@@ -5,8 +5,12 @@
 
 # Sprint Reports
 
+## Sprint 3
+[Planning - Mar 08, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-08-03-Sprint Planning Report)
+
+
 ## Sprint 2
-[Retrospective - Mar 07, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-07-03-Sprint-Retrospective-Report)
+[Retrospective - Mar 07, 2024](2024-07-03-Sprint-Retrospective-Report)
 
 [Planning - Feb 28, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-28-2-Sprint-Planning-Report)
 
