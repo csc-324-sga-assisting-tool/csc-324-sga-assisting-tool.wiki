@@ -6,5 +6,4 @@ For most of this project, we will be using [Google's TypeScript](https://google.
 Naming conventions or deviations from the style guide (if any) will be available in this wiki document
 
 ## Linter
-To enforce Google's style guide, we will be using their linter + formatter combo [gts](https://github.com/google/gts). It uses `eslint` and `prettier` under the hood to format and lint your code. While the process should be automated, any further instructions needed to use the tools will be included below:
-- No further work needed as of the writing of this document
+To enforce Google's style guide, we will be using their linter + formatter config for `eslint` and `prettier` available here [gts](https://github.com/google/gts). Running `npm run fix` should fix any autofixable linting and formatting issues in your code. Alterantively, setup `prettier` and `eslint` client in your editor (packages exist for both in `VSCode`). CI will be setup to run linter and formatter as part of any pull request soon.
