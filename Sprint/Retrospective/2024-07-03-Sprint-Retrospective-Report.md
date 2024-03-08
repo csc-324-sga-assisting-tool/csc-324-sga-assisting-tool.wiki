@@ -3,10 +3,15 @@
 ***What did each team member do last week?***
 
 *Elliot*:   Worked on Software Architecture and Design with a focus on the backend
+
 *Diogo*:   Worked on Software Architecture and Design with a focus on the backend
+
 *Jemzy*:   Worked on Backend Software Architecture and Design 
+
 *Yuki*:     Worked on Data modelling, Database schema, and Risk Assessment
+
 *Hiiro*:     Worked on Data modelling, Database schema, and Risk Assessment
+
 *Simon*:    Setup style guide, linter and `Next.js` for the project. Also worked on Sprint documents for the week and Milestone 5 planning and roadmap sections
 
 
