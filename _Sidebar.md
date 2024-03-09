@@ -3,6 +3,8 @@
 
 [Style Guide](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Style-Guide)
 
+[Testing](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Testing)
+
 # Sprint Reports
 
 ## Sprint 3
