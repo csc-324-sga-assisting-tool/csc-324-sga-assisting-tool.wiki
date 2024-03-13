@@ -1,6 +1,8 @@
 ### Customer Facing Improvements
 N/A - Our product is currently in the design phase
 
+
+
 ### Progress that isn't visible
 - Mostly completed Architecture and Design work
 	- Frontend will use a Model-View-Controller (MVC) pattern to handle what the user sees based on the data and updating the data based on user interactions
