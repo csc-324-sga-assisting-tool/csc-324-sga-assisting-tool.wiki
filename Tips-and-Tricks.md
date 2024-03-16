@@ -1,0 +1,1 @@
+Here's some tips when working on the project!
