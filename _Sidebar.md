@@ -5,6 +5,8 @@
 
 [Testing](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Testing)
 
+[Tips and Tricks](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Tips-and-Tricks)
+
 # Sprint Reports
 
 ## Sprint 4
