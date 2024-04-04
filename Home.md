@@ -72,4 +72,10 @@ Whenever you a create a pull request (PR), it will trigger a build of your code.
 - Increased code coverage (i.e. more lines have of code are covered by tests than they were before your PR)
 - Another team member has approved your changes
 
-you will be ready to merge your code to main and the changes will be live 🎊 
+you will be ready to merge your code to main and the changes will be live 🎊
+
+### Using the development-team branch
+
+Merging to  merge requires all tests to pass and will rebuild the live demo. In cases when your changes are not ready to be merged into main yet, however, you wanna work on the changes other team members made, the development-team branch offers a stop gap solution. Merge in `development-team` to your current branch then merge back your changes whenever you want to share your changes!
+
+Alternatively, feel free to create feature branches and work on those instead!
