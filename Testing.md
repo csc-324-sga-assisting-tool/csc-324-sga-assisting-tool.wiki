@@ -38,6 +38,8 @@ And you should be good to go!
 
 For guides, see the exisisting component tests as well as this [useful guide](https://www.robinwieruch.de/react-testing-library/) on using the library. The link above to the library provides more complete documentation on what utility functions are provided
 
+[Example Tests](https://testing-library.com/docs/react-testing-library/example-intro)
+
 ## Vitest
 
 For our projects, we will be using [vitest](https://vitest.dev/guide/) as our test runner. For those, familiar with `Jest`, `Vitest` provides a similar interface. Head over to the guide to see how to write tests. 
