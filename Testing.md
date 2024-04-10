@@ -55,8 +55,8 @@ const db = getFirestore();
 connectFirestoreEmulator(db, '127.0.0.1', 8080);
 ```
 
-then use `db` for your tests~
+then use `db` for your tests!
 
-You should likely but the above code in a `beforeAll` function in your tests, so the database is correctly setup at the beginning of your test; see the example test mentioned above and refer to Vitest docs menu
+You should likely put the above code in a `beforeAll` function in your tests, so the database is correctly setup at the beginning of your test; see the example test mentioned above and refer to Vitest docs menu
 
 Further reference: https://firebase.google.com/docs/emulator-suite/connect_and_prototype
