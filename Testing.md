@@ -10,9 +10,9 @@ As part of our project, we have already setup a few scripts:
   - this command runs tests once and exits; it will also generate a report used by your CI to assess code coverage
 
 
-## Tools
+# Tools
 
-### Firebase Emulator
+## Firebase Emulator
 
 Since our back-end uses `firebase` heavily, we use the [firebase emulator](https://firebase.google.com/docs/emulator-suite/connect_and_prototype) to test our code locally (i.e. without connecting to our firebase database) and in our CI's which have no network access. 
 
@@ -32,12 +32,21 @@ Run the following: `firebase setup:emulators:firestore`
 
 And you should be good to go!
 
+## React Testing Library
 
-### Other tools: Vitest and React Testing Library
+[`react-testing-library`]() provides utility functions for testing react components. Notably, it provides functions for rendering a React component, find a specific within a Component (for example finding a button within a form) and interacting with them. We will use `react-testing-library` to interact with our components and use `Vitest` (see below) to write the usual tests
+
+For guides, see the exisisting component tests as well as this [useful guide](https://www.robinwieruch.de/react-testing-library/) on using the library. The link above to the library provides more complete documentation on what utility functions are provided
+
+## Vitest
 
 For our projects, we will be using [vitest](https://vitest.dev/guide/) as our test runner. For those, familiar with `Jest`, `Vitest` provides a similar interface. Head over to the guide to see how to write tests. 
 
-To test our react components, we will use the [React Testing Library](https://testing-library.com/docs/). See the guide on how to test React components! Running tests and getting coverage is identical for both React code and regular TypeScript code
+`Vitest` doesn't have too much to learn and feel free to look at any of the exisiting tests to see how to write them. But some notable things to note are:
+- `describe` is a function that describes a test suite; `it` describes a single test within that suite.`assert` or `expect` can be used to test for different things within a test. 
+`beforeAll` and `afterAll`: these functions will be run once before and after your test suite respectively. Alternatively, `before` and `after` will be run before and after every single test! setup work needed for your tests that is repetetive for various tests should go in these functions
+
+And that's mostly it! See the guide if you want other utility functions for writing a test!
 
 ## Adding Tests
 
