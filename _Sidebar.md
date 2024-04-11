@@ -7,6 +7,8 @@
 
 [Tips and Tricks](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Tips-and-Tricks)
 
+[Add New Components to Frontend](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Add-New-Components-to-Frontend)
+
 # Sprint Reports
 
 ## Sprint 4
