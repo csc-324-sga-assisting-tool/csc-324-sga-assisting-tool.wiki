@@ -2,17 +2,17 @@
 
 ***What did each team member do last week?***
 
-*Elliot*: Finalized design work and made workflow + design diagrams
+*Elliot*: Refactoring firebase code to allow easy change and align with our architecture
 
-*Jemzy*:  Worked on mocking front end and choosing various libraries to use for our UI
+*Jemzy*:  Worked on help page and creating a new budget form for the demo
 
-*Diogo*:  Worked on mocking front end and choosing various libraries to use for our UI
+*Diogo*:  Worked on setting up firebase emulator for tests in our CI and local machines
 
-*Yuki*:   Improved database schema and figured out data needed for various pages of our app
+*Yuki*:   Worked on help page and creating a new budget form for the demo
 
-*Hiiro*:  Improved database schema and figured out data needed for various pages of our app
+*Hiiro*:  Getting familiar with react; (Hiiro was unable to come to class after returning from Spring Break for personal reasons) 
 
-*Simon*:  Setup Testing and CI, wrote up Sprint documents and Milestone
+*Simon*:  Worked on the dashboard page
 
 ## Group Dynamics
 
@@ -26,22 +26,14 @@ Work went well and communication was good. No one had any miscommunications to d
 
 - Same as last week (nothing new)
 
-***What do you want keep about your process for next Sprint***
-
-- Splitting into pairs
-
 ## Negatives
 
 ***What went badly or contrary to your expectations?***
 
-- Not everyone was on the same page on the exact work we were doing for the week so communication or agreeing on what to do was a challenge
-- Due to schedules, responsiveness and meeting on schedule was challenge
-
+- Simon did not assign work early enough causing a crunch towards the end of the demo
 
 ***What do you want to add or change about you process for next sprint***
 
-- Rotate pairs so people have different work and have a good idea of different parts of the project
-- Be more responsive on teams and proactive in letting others now if you will have issues getting work done / meeting on time
-- Try and give feedback on others work or acknowledge with a reaction on Teams
+- Make better use of Trello cards so we know what we're gonna be doing for this sprint, as well as tentative plans for the next one so people are aware of what is coming up
 
 
