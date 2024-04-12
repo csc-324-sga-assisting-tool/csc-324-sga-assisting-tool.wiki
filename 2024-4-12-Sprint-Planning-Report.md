@@ -1,32 +1,67 @@
 ## Capacity
-- Yuki and Hiiro could be assigned more work or more complex work
+24 person hours of work (4 person hours / team member)
+
 
 ## Goals
-- Sprint Reports
-	- Due: Friday, March 13
-- Progress on EPIC 1
-- Progress on on EPIC 6
-- Finalize CI
+- Update Dashboard with
+  - Functional Sidebar
+  - Budget Create form with more fields
+  - Sort and Filtering
+- Improve Front-end testing
+- Work on Authentication
+  - New User creation w/ Form
+- Budget / Event view page
+  - Data / Back end functions
+- Backend Refactor
+
+- Improved Documentation
+ - Testing
+ - FE components
+ - BE functions
+
+- Stakeholder Meetings
 
 ## Tasks Breakdown and Assignment
 
-- EPIC 1: Data access and Firebase
- - Implement code that fetches data from Firebase
-   - Write up functions to pull various pieces of data as defined in our data needs document
-   - *Diogo, Elliot*
+#### Testing
+- Navbar
+  - Simon (1 person hour)
+- Create Budget Form Improvement
+  - Yuki (1 person hour)
 
-- EPIC 6: Help Page + Beginning Front End Work
-   - Implement help page in React (design can be rudimentary for now)
-   - *Jemzy, Yuki, Hiiro*
+### Update Dashboard
+- Creating a functional Sidebar
+  - Hiiro (2 - 3 person hour)
+- Adding budget updates user stats
+  - Hiiro (1 person hour)
+- Sort and Filtering
+  - Elliot (1 - 2 person hour)
 
-- Setup auto deployment from beta branch and push to main on successful deployment
-  - *Simon*
+### Improve FE testing
+- Navbar Test
+  - Simon (1 person hour)
+- Make Budget form test
+  - Yuki (2 person hour)
+
+
+### Others
+- Authentication
+  - Jemzy (4 person hours)
+- Budget View Page Back End functions
+  - Diogo (2 - 3 person hours)
+- BE Refactor
+  - Elliot (2 - 3 person hours)
+
+### Milestone 8
+- Improved Docs
+ - Testing (Simon, 0.5 - 1 person hour)
+ - FE component (Jemzy, 0.5 - 1 person hour)
+ - Adding Backend Functions (Elliot, 0.5 person hour)
+- Stakeholder Meeting
+  - Elliot
+  - Hiiro, Yuki or Diogo
+
 
 #### Sprint Reports
-- Sprint Retrospective Report
-	- *Simon*
-- Sprint Planning Report
-	- *Simon*
-- Sprint Review Report 
-	- *Simon*
+- Simon (1.5 person hour)
 
