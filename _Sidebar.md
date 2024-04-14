@@ -1,5 +1,6 @@
 [Home](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki)
 
+[PRs](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/PRs-%E2%80%90-Pull-Requests)
 
 [Style Guide](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Style-Guide)
 
