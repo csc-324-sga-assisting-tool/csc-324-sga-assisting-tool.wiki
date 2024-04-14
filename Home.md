@@ -63,7 +63,7 @@ The above steps ensure you are working on the most recent code and your work is 
 
 ### Merging your changes
 
-Once you push your changes, your code is still gonna remain your own branch. To push it to `main`, the branch that is 'the true' branch for project and the branch that the demo works from, then you need to [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+Once you push your changes, your code is still gonna remain your own branch. To push it to `main`, the branch that is 'the true' branch for project and the branch that the demo works from, then you need to [create a pull request](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/PRs-%E2%80%90-Pull-Requests)
 
 Whenever you a create a pull request (PR), it will trigger a build of your code. Once the following conditions are met:
 - Your code builds successfully
