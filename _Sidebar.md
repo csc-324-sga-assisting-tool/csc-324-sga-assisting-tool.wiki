@@ -12,13 +12,13 @@
 
 # Sprint Reports
 
-## Sprint 5
+## Milestone 8
 
 [Review - April 17, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-17-Sprint-Review-Report)
 
 [Planning - April 12, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-12-Sprint-Planning-Report)
 
-## Sprint 4
+## Milestone 7
 
 [Retrospective - April 10, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024%E2%80%904%E2%80%9010%E2%80%90Sprint%E2%80%90Retrospective-Report)
 
@@ -26,7 +26,7 @@
 
 [Planning - Mar 13, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-3-13-Sprint-Planning-Report)
 
-## Sprint 3
+## Milestone 6
 
 [Retrospective - Mar 13, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024%E2%80%903%E2%80%9013%E2%80%90Sprint%E2%80%90Retrospective-Report)
 
@@ -36,14 +36,14 @@
 [Planning - Mar 08, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024%E2%80%9008%E2%80%9003%E2%80%90Sprint%E2%80%90Planning%E2%80%90Report)
 
 
-## Sprint 2
+## Milestone 5
 [Retrospective - Mar 07, 2024](2024-07-03-Sprint-Retrospective-Report)
 
 [Planning - Feb 28, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-28-2-Sprint-Planning-Report)
 
 [Review - Mar 05, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-05-3-Sprint-Review-Report)
 
-## Sprint 1 
+## Milestone 4
 [Retrospective - Feb 28, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/28-2-2024-Sprint-Retrospective-Report)
 
 [Review - Feb 26, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-26-2-Sprint-Review-Report)
