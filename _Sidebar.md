@@ -14,6 +14,8 @@
 
 ## Milestone 8
 
+[Retrospective - April 17, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-17-Sprint-Retrospective-Report)
+
 [Review - April 17, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-17-Sprint-Review-Report)
 
 [Planning - April 12, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-12-Sprint-Planning-Report)
