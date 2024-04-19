@@ -1,67 +1,30 @@
 ## Capacity
-24 person hours of work (4 person hours / team member)
+- Estimate of how long some work would take was off, so adjusting for this week.
+- The goal is still 24 person hours of work
 
 
 ## Goals
-- Update Dashboard with
-  - Functional Sidebar
-  - Budget Create form with more fields
-  - Sort and Filtering
-- Improve Front-end testing
-- Work on Authentication
-  - New User creation w/ Form
-- Budget / Event view page
-  - Data / Back end functions
-- Backend Refactor
+- Finish authentication
+- Add budget view page where users can see and add items to their budget
+- Add a dashboard view for the sga treasurer
+- Work on backlog tasks
+- Sprint / Milestone reports
 
-- Improved Documentation
- - Testing
- - FE components
- - BE functions
-
-- Stakeholder Meetings
 
 ## Tasks Breakdown and Assignment
 
-#### Testing
-- Navbar
-  - Simon (1 person hour)
-- Create Budget Form Improvement
-  - Yuki (1 person hour)
+- Finish authentication (finish sign in logic and implement logging in)
+  - Jemzy (6 person hours)
+- Add budget view page
+  - Back End code for adding and fetching items: Diogo (4 person hours)
+  - FE view: Hiiro and Yuki (8 person hours)
+- Create dashboard view for SGA treasurer
+  - Elliot (4 person hours)
+- Sprint / Milestone reports
+  - Simon (2 hours)
+- Backlog tasks
+  - Fix code coverage report: Simon (0.5 hours)
+  - Add global theme configuring colors and fixing navbar: Simon (1 hours)
+  - Create Sprint 10 tickets: Simon (0.5 hours)
 
-### Update Dashboard
-- Creating a functional Sidebar
-  - Hiiro (2 - 3 person hour)
-- Adding budget updates user stats
-  - Hiiro (1 person hour)
-- Sort and Filtering
-  - Elliot (1 - 2 person hour)
-
-### Improve FE testing
-- Navbar Test
-  - Simon (1 person hour)
-- Make Budget form test
-  - Yuki (2 person hour)
-
-
-### Others
-- Authentication
-  - Jemzy (4 person hours)
-- Budget View Page Back End functions
-  - Diogo (2 - 3 person hours)
-- BE Refactor
-  - Elliot (2 - 3 person hours)
-
-### Milestone 8
-- Improved Docs
- - Testing (Simon, 0.5 - 1 person hour)
- - FE component (Jemzy, 0.5 - 1 person hour)
- - Adding Backend Functions (Elliot, 0.5 person hour)
-- Stakeholder Meeting
-  - Elliot
-  - Hiiro, Yuki or Diogo
-
-
-#### Sprint Reports
-- Simon (1.5 person hour)
 
