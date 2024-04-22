@@ -41,7 +41,7 @@ The following scripts could come in handy for local development. They are define
 - `npm run test`: run our test suite
 - `npm run fix`: lint your code and fix every automatically fixable code or formatting issue
 - `npm run dev`: build the code and host it locally so you can see your changes
-  - *Note*: Navigating to http://localhost:3000 will **NOT** work. Instead you need to go to [http://localhost:3000/csc-324-sga-assisting-tool](http://localhost:3000/csc-324-sga-assisting-tool) to see your local build. This is a side effect of deploying our app to GitHub pages which hosts our website at that path
+  - *Note: Navigating to http://localhost:3000 takes you to the Log In page
 
 
 ## Publishing your Changes
