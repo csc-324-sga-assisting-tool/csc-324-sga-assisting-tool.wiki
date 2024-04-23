@@ -1,7 +1,12 @@
 ## Customer Facing Improvements
-- User's can add more information when adding budgets (event date, location and type)
+- Budget view page is implemented which lets users:
+  - Add Items to Budgets
+  - Submit Budgets
+  - Edit Budget details
+
+- SGA Dashboard which only displays submitted budgets for the SGA treasurer
+- Users can now create accounts and log in / log out
 
 ## Progress that isn't visible
-- Backend Refactor: Separate data fetching for backend logic so it's less work to swap out our backend database and no work to mock additional backend code since we have a mocked database that data fetching code can use
-- Added unit tests for the majority of our FE and increased our backend tests taking our code coverage from 14% to 57%
-- Added documentation for Testing and adding BE components as well as completed stakeholder meetings required for Milestone 8
+- Progress on BE function to allow users to duplicate budgets
+- Update user's pending events count when they create a new budget
