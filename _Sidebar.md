@@ -14,6 +14,8 @@
 
 ## Milestone 9
 
+[Sprint Review - April 23, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-23-Sprint-Review-Report)
+
 [Sprint Planning - April 19, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-19-Sprint-Planning-Report)
 
 ## Milestone 8
