@@ -13,8 +13,9 @@
 # Sprint Reports
 
 ## Milestone 10
+[DRAFT: Sprint Retrospective - May 1, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-1-Sprint-Retrospective-Report)
 
-[Sprint Reivew - April 29, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-29-Sprint-Review-Report)
+[DRAFT: Sprint Reivew - April 29, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-29-Sprint-Review-Report)
 
 [Sprint Planning - April 25, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-25-Sprint-Planning-Report)
 
