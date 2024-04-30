@@ -10,6 +10,10 @@
 
 [Add New Components to Frontend](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Add-New-Components-to-Frontend)
 
+# Bug Journals
+
+[Authentication Error Handling](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Bug-Journal-%E2%80%90-Authentication-Error-Handling)
+
 # Sprint Reports
 
 ## Milestone 10
