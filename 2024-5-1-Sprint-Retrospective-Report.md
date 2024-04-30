@@ -30,4 +30,6 @@ Work went well and communication was good. No one had any miscommunications to d
 
 ***What went badly or contrary to your expectations?***
 
+- SGA Budget Review page took far longer than expected, and we weren't able to finish.
+
 N/A
