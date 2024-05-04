@@ -15,11 +15,14 @@
 [Authentication Error Handling](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/Bug-Journal-%E2%80%90-Authentication-Error-Handling)
 
 # Sprint Reports
+## Milestone 11
+
+[Sprint Planning - May 3, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-3-Sprint-Planning-Report)
 
 ## Milestone 10
-[DRAFT: Sprint Retrospective - May 1, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-1-Sprint-Retrospective-Report)
+[Sprint Retrospective - May 1, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-1-Sprint-Retrospective-Report)
 
-[DRAFT: Sprint Reivew - April 29, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-29-Sprint-Review-Report)
+[Sprint Reivew - April 29, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-29-Sprint-Review-Report)
 
 [Sprint Planning - April 25, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-4-25-Sprint-Planning-Report)
 
