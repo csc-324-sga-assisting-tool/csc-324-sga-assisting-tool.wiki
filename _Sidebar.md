@@ -21,7 +21,7 @@
 
 [Sprint Reivew - TBD](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-14-Sprint-Review-Report)
 
-[Sprint Planning - TBD](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-8-Sprint-Planning-Report)
+[Sprint Planning - May 8, 2024](https://github.com/csc-324-sga-assisting-tool/csc-324-sga-assisting-tool/wiki/2024-5-8-Sprint-Planning-Report)
 
 ## Milestone 11
 
